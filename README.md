@@ -1,5 +1,7 @@
 # E-commerce Sales Analysis
 
+SQL • Google BigQuery • Python • Pandas • NumPy • SciPy • Matplotlib • Seaborn • Tableau Public • Google Colab • Data Cleaning • EDA • Statistical Analysis • Data Visualization
+
 ## Про проєкт
 
 Проєкт присвячений аналізу даних інтернет-магазину з метою дослідження поведінки користувачів, характеристик сесій, замовлень і продажів товарів.
