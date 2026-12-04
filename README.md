@@ -3,9 +3,8 @@
 SQL • Google BigQuery • Python • Pandas • NumPy • SciPy • Matplotlib • Seaborn • Tableau Public • Google Colab • Data Cleaning • EDA • Statistical Analysis • Data Visualization
 
 ### Dashboard Preview
-
+[Tableau Public Dashboard](https://public.tableau.com/app/profile/.73867364/viz/E-commerceSalesAnalysis_17955444965860/E-commerceSalesAnalysisOverview#1)
 ![General Overview](screenshots/dashboard_overview.png)
-
 ![Customer & Traffic Insights](screenshots/customer_traffic_insights.png)
 
 ## 📌 Про проєкт
