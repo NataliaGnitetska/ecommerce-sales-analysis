@@ -16,7 +16,7 @@ SQL • Google BigQuery • Python • Pandas • NumPy • SciPy • Matplotlib
 
 ## 📌 Google Colab
 
-[Переглянути ноутбук з аналізом](ТУТ_ПОСИЛАННЯ_НА_COLAB)
+[Відкрити ноутбук у Google Colab](https://colab.research.google.com/drive/1y-Fn-b38Kwk5P0Um9_o6Gt7tDhoKv2tH?usp=sharing)
 
 ## 📌 Джерело даних
 
