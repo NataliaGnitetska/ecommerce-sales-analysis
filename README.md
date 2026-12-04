@@ -99,5 +99,4 @@ SQL • Google BigQuery • Python • Pandas • NumPy • SciPy • Matplotlib
 
 Дашборд містить інтерактивні фільтри для дослідження даних за різними параметрами.
 
-**Посилання на Tableau Public:**  
-[View Dashboard](https://public.tableau.com/app/profile/.73867364/viz/E-commerceSalesAnalysis_17955444965860/E-commerceSalesAnalysisOverview#1)
+[Tableau Public Dashboard](https://public.tableau.com/app/profile/.73867364/viz/E-commerceSalesAnalysis_17955444965860/E-commerceSalesAnalysisOverview#1)
