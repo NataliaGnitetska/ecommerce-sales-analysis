@@ -2,13 +2,11 @@
 
 SQL • Google BigQuery • Python • Pandas • NumPy • SciPy • Matplotlib • Seaborn • Tableau Public • Google Colab • Data Cleaning • EDA • Statistical Analysis • Data Visualization
 
-## 📌 Dashboard Preview
+### Dashboard Preview
 
-### E-commerce Sales Analysis | Overview
-![E-commerce Sales Analysis | Overview](images/....png)
+![General Overview](screenshots/dashboard_overview.png)
 
-### E-commerce Sales Analysis | Customer & Traffic Insights
-![E-commerce Sales Analysis | Customer & Traffic Insights](images/....png)
+![Customer & Traffic Insights](screenshots/customer_traffic_insights.png)
 
 ## 📌 Про проєкт
 
