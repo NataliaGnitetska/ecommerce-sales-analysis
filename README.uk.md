@@ -1,3 +1,5 @@
+[English](README.md) | [Українська](README.uk.md)
+
 # E-commerce Sales Analysis
 
 SQL • Google BigQuery • Python • Pandas • NumPy • SciPy • Matplotlib • Seaborn • Tableau Public • Google Colab • Data Cleaning • EDA • Statistical Analysis • Data Visualization
